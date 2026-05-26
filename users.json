@@ -1,0 +1,47 @@
+[
+  {
+    "username": "Sharfin90 ",
+    "password": ""
+  },
+  {
+    "username": "Sharfin9099",
+    "password": "%"
+  },
+  {
+    "username": "Sharfin90",
+    "password": "hi"
+  },
+  {
+    "username": "sharfin90",
+    "password": "hi"
+  },
+  {
+    "username": "Sharfinneverdies67",
+    "password": "5"
+  },
+  {
+    "username": "Happy",
+    "password": "5",
+    "sudo": false
+  },
+  {
+    "username": "happy",
+    "password": "5",
+    "sudo": false
+  },
+  {
+    "username": "Hi",
+    "password": "5",
+    "sudo": true
+  },
+  {
+    "username": "u",
+    "password": "67",
+    "sudo": false
+  },
+  {
+    "username": "sharfin",
+    "password": "g",
+    "sudo": true
+  }
+]
